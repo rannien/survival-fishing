@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-bricolage);
+
+  --color-jungle-950: #051409;
+  --color-jungle-900: #0a2113;
+  --color-jungle-800: #10301c;
+  --color-jungle-700: #1b4428;
+  --color-jungle-600: #2d6440;
+  --color-jungle-500: #3f8355;
+  --color-jungle-400: #63a878;
+  --color-jungle-300: #93c7a4;
+  --color-jungle-200: #c2e3cc;
+  --color-jungle-100: #e4f4e8;
+}
+
+/* Repeating leaf-vein texture — an image tile can't be expressed with Tailwind tokens. */
+.bg-leaf-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M28 6c8 8 8 20 0 28-8-8-8-20 0-28z' fill='none' stroke='rgba(163,230,53,0.07)' stroke-width='1.5'/%3E%3Cpath d='M28 12v22' stroke='rgba(163,230,53,0.05)' stroke-width='1'/%3E%3C/svg%3E");
+}
